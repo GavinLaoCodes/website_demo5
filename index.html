@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alvarez Hardware - Modern Website Concept</title>
+<style>
+:root{--ink:#1c1917;--mute:#57534e;--line:#e7e5e4;--soft:#fafaf9;--accent:#c2410c;--accent2:#9a3412;--cream:#fff7ed}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.banner{background:#1c1917;color:#d6d3d1;font-size:13px;padding:8px 24px;text-align:center}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:14px 24px;gap:16px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:20px;letter-spacing:-0.02em}
+.brand span{color:var(--accent)}
+.links{display:flex;gap:22px;align-items:center;font-size:15px;flex-wrap:wrap}
+.links a{text-decoration:none;color:#44403c}
+.call{background:var(--accent);color:#fff!important;padding:12px 18px;border-radius:10px;font-weight:700}
+.hero{background:var(--cream);padding:96px 24px;border-bottom:1px solid #fed7aa}
+.hero .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 18px}
+h1{margin:0 0 22px;font-size:58px;line-height:1.04;letter-spacing:-0.03em;font-weight:800}
+.lede{margin:0 0 32px;font-size:19px;line-height:1.6;color:#44403c;max-width:560px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:17px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent2)}
+.btn.ghost{border:1px solid #a8a29e;color:var(--ink)}
+.card-hero{background:#fff;border-radius:20px;padding:28px;box-shadow:0 20px 50px rgba(120,53,15,.10);border:1px solid #fed7aa}
+.card-hero h3{margin:0 0 6px;font-size:20px}
+.card-hero p{margin:0 0 16px;color:var(--mute);font-size:15px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:15px;gap:12px}
+.row strong{font-weight:700;text-align:right}
+.stars{color:#f59e0b;font-weight:700}
+section{padding:88px 24px}
+.wrap{max-width:1200px;margin:0 auto}
+.sec-head{margin:0 0 12px;font-size:40px;letter-spacing:-0.02em;font-weight:800}
+.sec-sub{margin:0 0 40px;font-size:18px;color:var(--mute);max-width:660px;line-height:1.6}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.story p{font-size:18px;line-height:1.75;color:#44403c;margin:0 0 18px}
+.photo{height:380px;border-radius:20px;background:linear-gradient(160deg,#fed7aa,#fafaf9);display:flex;align-items:flex-end;padding:20px}
+.photo span{background:#fff;border-radius:10px;padding:10px 14px;font-size:14px;color:var(--mute)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{padding:10px 18px;border-radius:999px;border:1px solid #d6d3d1;background:#fff;font-size:14px;font-weight:600;cursor:pointer;color:var(--ink);font-family:inherit}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.cat{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.cat h3{margin:0 0 8px;font-size:18px}
+.cat p{margin:0;font-size:15px;line-height:1.6;color:var(--mute)}
+.placeholder{font-size:13px;color:#92400e;background:#fef3c7;display:inline-block;padding:4px 10px;border-radius:6px;margin-top:20px}
+.quote-box{background:var(--soft);border-radius:20px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.quote-box blockquote{margin:0;font-size:22px;line-height:1.5;font-weight:600}
+.quote-box .meta{color:var(--mute);font-size:15px;line-height:1.6}
+.visit{background:var(--ink);color:#fff}
+.visit .sec-sub{color:#a8a29e}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.item{margin-bottom:20px;font-size:17px;line-height:1.6}
+.item b{display:block;color:#a8a29e;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.item a{color:#fff}
+.ask{background:#fff;color:var(--ink);border-radius:20px;padding:32px;display:grid;gap:14px}
+.ask h3{margin:0;font-size:20px}
+.ask p.s{margin:0;color:var(--mute);font-size:15px;line-height:1.5}
+.ask label{font-size:13px;font-weight:600;color:var(--mute);display:grid;gap:6px}
+.ask input,.ask textarea{padding:13px 14px;border:1px solid #d6d3d1;border-radius:10px;font-size:15px;width:100%;font-family:inherit}
+.ask textarea{min-height:80px;resize:vertical}
+.ask button{background:var(--accent);color:#fff;border:none;padding:15px;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.ask .ok{display:none;color:#15803d;font-weight:600;font-size:15px;margin:0}
+footer{padding:48px 24px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .in{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+@media (max-width:860px){
+  .hero .in,.story,.quote-box,.vgrid{grid-template-columns:1fr}
+  h1{font-size:42px}.sec-head{font-size:32px}
+  .links a:not(.call){display:none}
+  section{padding:64px 20px}.hero{padding:64px 20px}
+}
+</style>
+</head>
+<body>
+
+<div class="banner">Website concept by Gavin Lao. Details from public listings; confirm with the owner before publishing. Not affiliated with or endorsed by Alvarez Hardware.</div>
+
+<header>
+  <div class="nav">
+    <div class="brand">Alvarez <span>Hardware</span></div>
+    <nav class="links">
+      <a href="#story">Our story</a>
+      <a href="#shop">What we carry</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+      <a href="tel:+13127333567" class="call">Call (312) 733-3567</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="in">
+    <div>
+      <span class="eyebrow">Pilsen &middot; 18th Street &middot; Family owned</span>
+      <h1>Your neighborhood hardware store, since the 1980s.</h1>
+      <p class="lede">Tools, pipe fittings, and the supplies for every project, with someone behind the counter who knows the answer. Call ahead to check if we have it.</p>
+      <div class="btns">
+        <a href="tel:+13127333567" class="btn primary">Call to check stock</a>
+        <a href="#visit" class="btn ghost">Hours &amp; directions</a>
+      </div>
+    </div>
+    <div class="card-hero">
+      <h3>1323 W 18th St, Chicago, IL 60608</h3>
+      <p>Hardware store &middot; Wheelchair accessible entrance</p>
+      <div class="row"><span>Hours</span><strong>8 am &ndash; 6 pm<br><small style="font-weight:500;color:#92400e">Confirm daily hours</small></strong></div>
+      <div class="row"><span>Phone</span><strong>(312) 733-3567</strong></div>
+      <div class="row"><span>Google rating</span><strong><span class="stars">&#9733;</span> 4.6 &middot; 94 reviews</strong></div>
+    </div>
+  </div>
+</div>
+
+<section id="story">
+  <div class="wrap story">
+    <div>
+      <h2 class="sec-head">Three generations on 18th Street</h2>
+      <p>Rodolfo Alvarez bought the store from his father-in-law in the 1980s, and he's been behind the counter ever since. In a neighborhood that has changed a lot, this has stayed a place where people know your name.</p>
+      <p>His grandson Julian is learning the business, so the store stays in the family.</p>
+      <span class="placeholder">Draft story from a 2022 WTTW profile. Owner to approve wording.</span>
+    </div>
+    <div class="photo"><span>[Photo of the storefront or Mr. Alvarez at the counter]</span></div>
+  </div>
+</section>
+
+<section id="shop" style="background:var(--soft)">
+  <div class="wrap">
+    <h2 class="sec-head">What we carry</h2>
+    <p class="sec-sub">A packed store with a little of everything. Not sure we have it? Call or send a quick question.</p>
+    <div class="tabs" id="tabs"></div>
+    <div class="grid" id="cats"></div>
+    <span class="placeholder">Categories are placeholders. Confirm what the store stocks.</span>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="sec-head">What the neighborhood says</h2>
+    <p class="sec-sub">Rated 4.6 on Google from 94 reviews.</p>
+    <div class="quote-box">
+      <blockquote>&ldquo;Excellent service, selection, and price.&rdquo;</blockquote>
+      <div class="meta">Google review<br>Add more verified reviews, with permission.</div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div class="wrap vgrid">
+    <div>
+      <h2 class="sec-head" style="color:#fff">Stop by</h2>
+      <p class="sec-sub">On 18th Street in Pilsen.</p>
+      <div class="item"><b>Address</b>1323 W 18th St, Chicago, IL 60608</div>
+      <div class="item"><b>Phone</b><a href="tel:+13127333567">(312) 733-3567</a></div>
+      <div class="item"><b>Hours</b>8 am &ndash; 6 pm (confirm daily hours)</div>
+      <a href="https://www.google.com/maps/search/?api=1&query=1323+W+18th+St+Chicago+IL+60608" class="btn primary" style="display:inline-block;margin-top:8px">Get directions</a>
+    </div>
+    <form class="ask" id="ask">
+      <h3>Do you have it?</h3>
+      <p class="s">Ask before you make the trip. We'll call or text you back.</p>
+      <label>Name<input name="name" required></label>
+      <label>Phone<input name="phone" type="tel" required></label>
+      <label>What are you looking for?<textarea name="item" required placeholder="e.g. 1/2&quot; copper elbow, snow shovel"></textarea></label>
+      <button type="submit">Send question</button>
+      <p class="ok" id="ok">Thanks. We'll get back to you.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="in">
+    <span>&copy; Alvarez Hardware. 1323 W 18th St, Chicago, IL 60608.</span>
+    <span>Concept page. Business details from public listings.</span>
+  </div>
+</footer>
+
+<script>
+const cats = {
+  home: { label: 'Home repair', items: [
+    ['Plumbing', 'Pipe fittings, valves, and repair parts.'],
+    ['Electrical', 'Outlets, switches, cords, and bulbs.'],
+    ['Fasteners', 'Screws, nails, anchors, and bolts.']
+  ]},
+  tools: { label: 'Tools', items: [
+    ['Hand tools', 'Hammers, wrenches, pliers, and screwdrivers.'],
+    ['Paint supplies', 'Brushes, rollers, tape, and patching.'],
+    ['Keys & locks', 'Locks, hasps, and door hardware.']
+  ]},
+  season: { label: 'Seasonal', items: [
+    ['Winter', 'Shovels, ice melt, and weatherstripping.'],
+    ['Garden', 'Hoses, tools, and outdoor supplies.']
+  ]}
+};
+const tabsEl = document.getElementById('tabs');
+const catsEl = document.getElementById('cats');
+function render(key) {
+  tabsEl.innerHTML = Object.keys(cats).map(k =>
+    `<button class="tab ${k === key ? 'on' : ''}" data-k="${k}">${cats[k].label}</button>`).join('');
+  catsEl.innerHTML = cats[key].items.map(([t, d]) =>
+    `<div class="cat"><h3>${t}</h3><p>${d}</p></div>`).join('');
+}
+tabsEl.addEventListener('click', e => {
+  const b = e.target.closest('[data-k]');
+  if (b) render(b.dataset.k);
+});
+render('home');
+
+document.getElementById('ask').addEventListener('submit', e => {
+  e.preventDefault();
+  document.getElementById('ok').style.display = 'block';
+  e.target.reset();
+});
+</script>
+</body>
+</html>
